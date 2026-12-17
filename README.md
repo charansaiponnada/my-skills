@@ -17,6 +17,13 @@ A skill for building interfaces with Google's Material Design 3 (M3) across Reac
 
 - Skill: [material-you-kit/SKILL.md](material-you-kit/SKILL.md)
 
+### [eclipse](eclipse/SKILL.md)
+
+Turns a talking take, a voice note or a topic into a short vertical video (Shorts, Reels, TikTok) made of moving minimalist posters in black, white and one red. Built in code locally, MIT licensed (© Final Phase).
+
+- Skill: [eclipse/SKILL.md](eclipse/SKILL.md)
+- Docs: [eclipse/README.md](eclipse/README.md)
+
 ## Install
 
 ### From source (Claude Code)
